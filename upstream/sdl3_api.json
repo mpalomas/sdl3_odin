@@ -1,5 +1,5 @@
 {
- "sdl_version": "3.4.20",
+ "sdl_version": "3.4.22",
  "headers": [
   {
    "name": "SDL.h",
@@ -4662,7 +4662,7 @@
     {
      "name": "SDL_LoadWAV_IO",
      "header": "SDL_audio.h",
-     "line": 2242,
+     "line": 2247,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -4744,7 +4744,7 @@
     {
      "name": "SDL_LoadWAV",
      "header": "SDL_audio.h",
-     "line": 2278,
+     "line": 2288,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -4818,7 +4818,7 @@
     {
      "name": "SDL_MixAudio",
      "header": "SDL_audio.h",
-     "line": 2314,
+     "line": 2324,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -4888,7 +4888,7 @@
     {
      "name": "SDL_ConvertAudioSamples",
      "header": "SDL_audio.h",
-     "line": 2344,
+     "line": 2354,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -4982,7 +4982,7 @@
     {
      "name": "SDL_GetAudioFormatName",
      "header": "SDL_audio.h",
-     "line": 2357,
+     "line": 2367,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -5016,7 +5016,7 @@
     {
      "name": "SDL_GetSilenceValueForFormat",
      "header": "SDL_audio.h",
-     "line": 2373,
+     "line": 2383,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -7266,7 +7266,7 @@
     {
      "name": "SDL_ShowOpenFileDialog",
      "header": "SDL_dialog.h",
-     "line": 166,
+     "line": 170,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -7360,7 +7360,7 @@
     {
      "name": "SDL_ShowSaveFileDialog",
      "header": "SDL_dialog.h",
-     "line": 215,
+     "line": 223,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -7446,7 +7446,7 @@
     {
      "name": "SDL_ShowOpenFolderDialog",
      "header": "SDL_dialog.h",
-     "line": 260,
+     "line": 269,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -7520,23 +7520,23 @@
     {
      "name": "SDL_FileDialogType",
      "header": "SDL_dialog.h",
-     "line": 272,
+     "line": 281,
      "kind": "enum",
      "constants": [
       {
        "name": "SDL_FILEDIALOG_OPENFILE",
        "value": 0,
-       "line": 274
+       "line": 283
       },
       {
        "name": "SDL_FILEDIALOG_SAVEFILE",
        "value": 1,
-       "line": 275
+       "line": 284
       },
       {
        "name": "SDL_FILEDIALOG_OPENFOLDER",
        "value": 2,
-       "line": 276
+       "line": 285
       }
      ],
      "platforms": [
@@ -7549,7 +7549,7 @@
     {
      "name": "SDL_FileDialogType",
      "header": "SDL_dialog.h",
-     "line": 277,
+     "line": 286,
      "kind": "typedef",
      "type": {
       "t": "enum",
@@ -7566,7 +7566,7 @@
     {
      "name": "SDL_ShowFileDialogWithProperties",
      "header": "SDL_dialog.h",
-     "line": 326,
+     "line": 338,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -7624,7 +7624,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_FILTERS_POINTER",
      "header": "SDL_dialog.h",
-     "line": 328,
+     "line": 340,
      "kind": "macro",
      "body": "\"SDL.filedialog.filters\"",
      "guard": "",
@@ -7639,7 +7639,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_NFILTERS_NUMBER",
      "header": "SDL_dialog.h",
-     "line": 329,
+     "line": 341,
      "kind": "macro",
      "body": "\"SDL.filedialog.nfilters\"",
      "guard": "",
@@ -7654,7 +7654,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_WINDOW_POINTER",
      "header": "SDL_dialog.h",
-     "line": 330,
+     "line": 342,
      "kind": "macro",
      "body": "\"SDL.filedialog.window\"",
      "guard": "",
@@ -7669,7 +7669,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_LOCATION_STRING",
      "header": "SDL_dialog.h",
-     "line": 331,
+     "line": 343,
      "kind": "macro",
      "body": "\"SDL.filedialog.location\"",
      "guard": "",
@@ -7684,7 +7684,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_MANY_BOOLEAN",
      "header": "SDL_dialog.h",
-     "line": 332,
+     "line": 344,
      "kind": "macro",
      "body": "\"SDL.filedialog.many\"",
      "guard": "",
@@ -7699,7 +7699,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_TITLE_STRING",
      "header": "SDL_dialog.h",
-     "line": 333,
+     "line": 345,
      "kind": "macro",
      "body": "\"SDL.filedialog.title\"",
      "guard": "",
@@ -7714,7 +7714,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_ACCEPT_STRING",
      "header": "SDL_dialog.h",
-     "line": 334,
+     "line": 346,
      "kind": "macro",
      "body": "\"SDL.filedialog.accept\"",
      "guard": "",
@@ -7729,7 +7729,7 @@
     {
      "name": "SDL_PROP_FILE_DIALOG_CANCEL_STRING",
      "header": "SDL_dialog.h",
-     "line": 335,
+     "line": 347,
      "kind": "macro",
      "body": "\"SDL.filedialog.cancel\"",
      "guard": "",
@@ -80626,7 +80626,7 @@
     {
      "name": "SDL_LoadSurface_IO",
      "header": "SDL_surface.h",
-     "line": 531,
+     "line": 536,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80672,7 +80672,7 @@
     {
      "name": "SDL_LoadSurface",
      "header": "SDL_surface.h",
-     "line": 550,
+     "line": 560,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80710,7 +80710,7 @@
     {
      "name": "SDL_LoadBMP_IO",
      "header": "SDL_surface.h",
-     "line": 572,
+     "line": 587,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80756,7 +80756,7 @@
     {
      "name": "SDL_LoadBMP",
      "header": "SDL_surface.h",
-     "line": 592,
+     "line": 612,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80794,7 +80794,7 @@
     {
      "name": "SDL_SaveBMP_IO",
      "header": "SDL_surface.h",
-     "line": 618,
+     "line": 638,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -80848,7 +80848,7 @@
     {
      "name": "SDL_SaveBMP",
      "header": "SDL_surface.h",
-     "line": 642,
+     "line": 662,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -80894,7 +80894,7 @@
     {
      "name": "SDL_LoadPNG_IO",
      "header": "SDL_surface.h",
-     "line": 668,
+     "line": 689,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80940,7 +80940,7 @@
     {
      "name": "SDL_LoadPNG",
      "header": "SDL_surface.h",
-     "line": 692,
+     "line": 714,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -80978,7 +80978,7 @@
     {
      "name": "SDL_SavePNG_IO",
      "header": "SDL_surface.h",
-     "line": 712,
+     "line": 734,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81032,7 +81032,7 @@
     {
      "name": "SDL_SavePNG",
      "header": "SDL_surface.h",
-     "line": 730,
+     "line": 752,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81078,7 +81078,7 @@
     {
      "name": "SDL_SetSurfaceRLE",
      "header": "SDL_surface.h",
-     "line": 752,
+     "line": 774,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81120,7 +81120,7 @@
     {
      "name": "SDL_SurfaceHasRLE",
      "header": "SDL_surface.h",
-     "line": 768,
+     "line": 790,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81154,7 +81154,7 @@
     {
      "name": "SDL_SetSurfaceColorKey",
      "header": "SDL_surface.h",
-     "line": 795,
+     "line": 817,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81204,7 +81204,7 @@
     {
      "name": "SDL_SurfaceHasColorKey",
      "header": "SDL_surface.h",
-     "line": 812,
+     "line": 834,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81238,7 +81238,7 @@
     {
      "name": "SDL_GetSurfaceColorKey",
      "header": "SDL_surface.h",
-     "line": 834,
+     "line": 856,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81284,7 +81284,7 @@
     {
      "name": "SDL_SetSurfaceColorMod",
      "header": "SDL_surface.h",
-     "line": 860,
+     "line": 882,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81342,7 +81342,7 @@
     {
      "name": "SDL_GetSurfaceColorMod",
      "header": "SDL_surface.h",
-     "line": 881,
+     "line": 903,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81412,7 +81412,7 @@
     {
      "name": "SDL_SetSurfaceAlphaMod",
      "header": "SDL_surface.h",
-     "line": 904,
+     "line": 926,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81454,7 +81454,7 @@
     {
      "name": "SDL_GetSurfaceAlphaMod",
      "header": "SDL_surface.h",
-     "line": 921,
+     "line": 943,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81500,7 +81500,7 @@
     {
      "name": "SDL_SetSurfaceBlendMode",
      "header": "SDL_surface.h",
-     "line": 942,
+     "line": 964,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81542,7 +81542,7 @@
     {
      "name": "SDL_GetSurfaceBlendMode",
      "header": "SDL_surface.h",
-     "line": 958,
+     "line": 980,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81588,7 +81588,7 @@
     {
      "name": "SDL_SetSurfaceClipRect",
      "header": "SDL_surface.h",
-     "line": 982,
+     "line": 1004,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81634,7 +81634,7 @@
     {
      "name": "SDL_GetSurfaceClipRect",
      "header": "SDL_surface.h",
-     "line": 1004,
+     "line": 1026,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81680,7 +81680,7 @@
     {
      "name": "SDL_FlipSurface",
      "header": "SDL_surface.h",
-     "line": 1019,
+     "line": 1041,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -81722,7 +81722,7 @@
     {
      "name": "SDL_RotateSurface",
      "header": "SDL_surface.h",
-     "line": 1048,
+     "line": 1070,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -81768,7 +81768,7 @@
     {
      "name": "SDL_DuplicateSurface",
      "header": "SDL_surface.h",
-     "line": 1069,
+     "line": 1091,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -81806,7 +81806,7 @@
     {
      "name": "SDL_ScaleSurface",
      "header": "SDL_surface.h",
-     "line": 1091,
+     "line": 1113,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -81868,7 +81868,7 @@
     {
      "name": "SDL_ConvertSurface",
      "header": "SDL_surface.h",
-     "line": 1120,
+     "line": 1142,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -81914,7 +81914,7 @@
     {
      "name": "SDL_ConvertSurfaceAndColorspace",
      "header": "SDL_surface.h",
-     "line": 1149,
+     "line": 1171,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -81988,7 +81988,7 @@
     {
      "name": "SDL_ConvertPixels",
      "header": "SDL_surface.h",
-     "line": 1173,
+     "line": 1195,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82082,7 +82082,7 @@
     {
      "name": "SDL_ConvertPixelsAndColorspace",
      "header": "SDL_surface.h",
-     "line": 1206,
+     "line": 1228,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82208,7 +82208,7 @@
     {
      "name": "SDL_PremultiplyAlpha",
      "header": "SDL_surface.h",
-     "line": 1232,
+     "line": 1254,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82310,7 +82310,7 @@
     {
      "name": "SDL_PremultiplySurfaceAlpha",
      "header": "SDL_surface.h",
-     "line": 1250,
+     "line": 1272,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82352,7 +82352,7 @@
     {
      "name": "SDL_ClearSurface",
      "header": "SDL_surface.h",
-     "line": 1273,
+     "line": 1295,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82418,7 +82418,7 @@
     {
      "name": "SDL_FillSurfaceRect",
      "header": "SDL_surface.h",
-     "line": 1301,
+     "line": 1323,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82472,7 +82472,7 @@
     {
      "name": "SDL_FillSurfaceRects",
      "header": "SDL_surface.h",
-     "line": 1329,
+     "line": 1351,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82534,7 +82534,7 @@
     {
      "name": "SDL_BlitSurface",
      "header": "SDL_surface.h",
-     "line": 1402,
+     "line": 1424,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82604,7 +82604,7 @@
     {
      "name": "SDL_BlitSurfaceUnchecked",
      "header": "SDL_surface.h",
-     "line": 1426,
+     "line": 1448,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82674,7 +82674,7 @@
     {
      "name": "SDL_BlitSurfaceScaled",
      "header": "SDL_surface.h",
-     "line": 1450,
+     "line": 1472,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82752,7 +82752,7 @@
     {
      "name": "SDL_BlitSurfaceUncheckedScaled",
      "header": "SDL_surface.h",
-     "line": 1475,
+     "line": 1497,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82830,7 +82830,7 @@
     {
      "name": "SDL_StretchSurface",
      "header": "SDL_surface.h",
-     "line": 1498,
+     "line": 1520,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82908,7 +82908,7 @@
     {
      "name": "SDL_BlitSurfaceTiled",
      "header": "SDL_surface.h",
-     "line": 1523,
+     "line": 1545,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -82978,7 +82978,7 @@
     {
      "name": "SDL_BlitSurfaceTiledWithScale",
      "header": "SDL_surface.h",
-     "line": 1552,
+     "line": 1574,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83064,7 +83064,7 @@
     {
      "name": "SDL_BlitSurface9Grid",
      "header": "SDL_surface.h",
-     "line": 1588,
+     "line": 1610,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83182,7 +83182,7 @@
     {
      "name": "SDL_MapSurfaceRGB",
      "header": "SDL_surface.h",
-     "line": 1621,
+     "line": 1643,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83240,7 +83240,7 @@
     {
      "name": "SDL_MapSurfaceRGBA",
      "header": "SDL_surface.h",
-     "line": 1655,
+     "line": 1677,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83306,7 +83306,7 @@
     {
      "name": "SDL_ReadSurfacePixel",
      "header": "SDL_surface.h",
-     "line": 1685,
+     "line": 1707,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83404,7 +83404,7 @@
     {
      "name": "SDL_ReadSurfacePixelFloat",
      "header": "SDL_surface.h",
-     "line": 1712,
+     "line": 1734,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83502,7 +83502,7 @@
     {
      "name": "SDL_WriteSurfacePixel",
      "header": "SDL_surface.h",
-     "line": 1738,
+     "line": 1760,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -83584,7 +83584,7 @@
     {
      "name": "SDL_WriteSurfacePixelFloat",
      "header": "SDL_surface.h",
-     "line": 1761,
+     "line": 1783,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -87692,10 +87692,10 @@
      "header": "SDL_version.h",
      "line": 65,
      "kind": "macro",
-     "body": "20",
+     "body": "22",
      "guard": "",
      "ctype": "i32",
-     "value": "20",
+     "value": "22",
      "platforms": [
       "linux",
       "macos",
@@ -87710,7 +87710,7 @@
      "body": "SDL_VERSIONNUM(SDL_MAJOR_VERSION, SDL_MINOR_VERSION, SDL_MICRO_VERSION)",
      "guard": "",
      "ctype": "i32",
-     "value": "3004020",
+     "value": "3004022",
      "platforms": [
       "linux",
       "macos",
@@ -90330,7 +90330,7 @@
     {
      "name": "SDL_CreateWindow",
      "header": "SDL_video.h",
-     "line": 1184,
+     "line": 1192,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -90392,7 +90392,7 @@
     {
      "name": "SDL_CreatePopupWindow",
      "header": "SDL_video.h",
-     "line": 1260,
+     "line": 1268,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -90470,7 +90470,7 @@
     {
      "name": "SDL_CreateWindowWithProperties",
      "header": "SDL_video.h",
-     "line": 1409,
+     "line": 1417,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -90504,7 +90504,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_ALWAYS_ON_TOP_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1411,
+     "line": 1419,
      "kind": "macro",
      "body": "\"SDL.window.create.always_on_top\"",
      "guard": "",
@@ -90519,7 +90519,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_BORDERLESS_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1412,
+     "line": 1420,
      "kind": "macro",
      "body": "\"SDL.window.create.borderless\"",
      "guard": "",
@@ -90534,7 +90534,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_CONSTRAIN_POPUP_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1413,
+     "line": 1421,
      "kind": "macro",
      "body": "\"SDL.window.create.constrain_popup\"",
      "guard": "",
@@ -90549,7 +90549,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_FOCUSABLE_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1414,
+     "line": 1422,
      "kind": "macro",
      "body": "\"SDL.window.create.focusable\"",
      "guard": "",
@@ -90564,7 +90564,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_EXTERNAL_GRAPHICS_CONTEXT_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1415,
+     "line": 1423,
      "kind": "macro",
      "body": "\"SDL.window.create.external_graphics_context\"",
      "guard": "",
@@ -90579,7 +90579,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_FLAGS_NUMBER",
      "header": "SDL_video.h",
-     "line": 1416,
+     "line": 1424,
      "kind": "macro",
      "body": "\"SDL.window.create.flags\"",
      "guard": "",
@@ -90594,7 +90594,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_FULLSCREEN_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1417,
+     "line": 1425,
      "kind": "macro",
      "body": "\"SDL.window.create.fullscreen\"",
      "guard": "",
@@ -90609,7 +90609,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_HEIGHT_NUMBER",
      "header": "SDL_video.h",
-     "line": 1418,
+     "line": 1426,
      "kind": "macro",
      "body": "\"SDL.window.create.height\"",
      "guard": "",
@@ -90624,7 +90624,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_HIDDEN_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1419,
+     "line": 1427,
      "kind": "macro",
      "body": "\"SDL.window.create.hidden\"",
      "guard": "",
@@ -90639,7 +90639,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_HIGH_PIXEL_DENSITY_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1420,
+     "line": 1428,
      "kind": "macro",
      "body": "\"SDL.window.create.high_pixel_density\"",
      "guard": "",
@@ -90654,7 +90654,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_MAXIMIZED_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1421,
+     "line": 1429,
      "kind": "macro",
      "body": "\"SDL.window.create.maximized\"",
      "guard": "",
@@ -90669,7 +90669,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_MENU_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1422,
+     "line": 1430,
      "kind": "macro",
      "body": "\"SDL.window.create.menu\"",
      "guard": "",
@@ -90684,7 +90684,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_METAL_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1423,
+     "line": 1431,
      "kind": "macro",
      "body": "\"SDL.window.create.metal\"",
      "guard": "",
@@ -90699,7 +90699,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_MINIMIZED_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1424,
+     "line": 1432,
      "kind": "macro",
      "body": "\"SDL.window.create.minimized\"",
      "guard": "",
@@ -90714,7 +90714,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_MODAL_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1425,
+     "line": 1433,
      "kind": "macro",
      "body": "\"SDL.window.create.modal\"",
      "guard": "",
@@ -90729,7 +90729,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_MOUSE_GRABBED_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1426,
+     "line": 1434,
      "kind": "macro",
      "body": "\"SDL.window.create.mouse_grabbed\"",
      "guard": "",
@@ -90744,7 +90744,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_OPENGL_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1427,
+     "line": 1435,
      "kind": "macro",
      "body": "\"SDL.window.create.opengl\"",
      "guard": "",
@@ -90759,7 +90759,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_PARENT_POINTER",
      "header": "SDL_video.h",
-     "line": 1428,
+     "line": 1436,
      "kind": "macro",
      "body": "\"SDL.window.create.parent\"",
      "guard": "",
@@ -90774,7 +90774,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_RESIZABLE_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1429,
+     "line": 1437,
      "kind": "macro",
      "body": "\"SDL.window.create.resizable\"",
      "guard": "",
@@ -90789,7 +90789,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_TITLE_STRING",
      "header": "SDL_video.h",
-     "line": 1430,
+     "line": 1438,
      "kind": "macro",
      "body": "\"SDL.window.create.title\"",
      "guard": "",
@@ -90804,7 +90804,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_TRANSPARENT_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1431,
+     "line": 1439,
      "kind": "macro",
      "body": "\"SDL.window.create.transparent\"",
      "guard": "",
@@ -90819,7 +90819,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_TOOLTIP_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1432,
+     "line": 1440,
      "kind": "macro",
      "body": "\"SDL.window.create.tooltip\"",
      "guard": "",
@@ -90834,7 +90834,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_UTILITY_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1433,
+     "line": 1441,
      "kind": "macro",
      "body": "\"SDL.window.create.utility\"",
      "guard": "",
@@ -90849,7 +90849,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_VULKAN_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1434,
+     "line": 1442,
      "kind": "macro",
      "body": "\"SDL.window.create.vulkan\"",
      "guard": "",
@@ -90864,7 +90864,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WIDTH_NUMBER",
      "header": "SDL_video.h",
-     "line": 1435,
+     "line": 1443,
      "kind": "macro",
      "body": "\"SDL.window.create.width\"",
      "guard": "",
@@ -90879,7 +90879,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_X_NUMBER",
      "header": "SDL_video.h",
-     "line": 1436,
+     "line": 1444,
      "kind": "macro",
      "body": "\"SDL.window.create.x\"",
      "guard": "",
@@ -90894,7 +90894,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_Y_NUMBER",
      "header": "SDL_video.h",
-     "line": 1437,
+     "line": 1445,
      "kind": "macro",
      "body": "\"SDL.window.create.y\"",
      "guard": "",
@@ -90909,7 +90909,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_COCOA_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1438,
+     "line": 1446,
      "kind": "macro",
      "body": "\"SDL.window.create.cocoa.window\"",
      "guard": "",
@@ -90924,7 +90924,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_COCOA_VIEW_POINTER",
      "header": "SDL_video.h",
-     "line": 1439,
+     "line": 1447,
      "kind": "macro",
      "body": "\"SDL.window.create.cocoa.view\"",
      "guard": "",
@@ -90939,7 +90939,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WINDOWSCENE_POINTER",
      "header": "SDL_video.h",
-     "line": 1440,
+     "line": 1448,
      "kind": "macro",
      "body": "\"SDL.window.create.uikit.windowscene\"",
      "guard": "",
@@ -90954,7 +90954,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WAYLAND_SURFACE_ROLE_CUSTOM_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1441,
+     "line": 1449,
      "kind": "macro",
      "body": "\"SDL.window.create.wayland.surface_role_custom\"",
      "guard": "",
@@ -90969,7 +90969,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WAYLAND_CREATE_EGL_WINDOW_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1442,
+     "line": 1450,
      "kind": "macro",
      "body": "\"SDL.window.create.wayland.create_egl_window\"",
      "guard": "",
@@ -90984,7 +90984,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WAYLAND_WL_SURFACE_POINTER",
      "header": "SDL_video.h",
-     "line": 1443,
+     "line": 1451,
      "kind": "macro",
      "body": "\"SDL.window.create.wayland.wl_surface\"",
      "guard": "",
@@ -90999,7 +90999,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WIN32_HWND_POINTER",
      "header": "SDL_video.h",
-     "line": 1444,
+     "line": 1452,
      "kind": "macro",
      "body": "\"SDL.window.create.win32.hwnd\"",
      "guard": "",
@@ -91014,7 +91014,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_WIN32_PIXEL_FORMAT_HWND_POINTER",
      "header": "SDL_video.h",
-     "line": 1445,
+     "line": 1453,
      "kind": "macro",
      "body": "\"SDL.window.create.win32.pixel_format_hwnd\"",
      "guard": "",
@@ -91029,7 +91029,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_X11_WINDOW_NUMBER",
      "header": "SDL_video.h",
-     "line": 1446,
+     "line": 1454,
      "kind": "macro",
      "body": "\"SDL.window.create.x11.window\"",
      "guard": "",
@@ -91044,7 +91044,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_EMSCRIPTEN_CANVAS_ID_STRING",
      "header": "SDL_video.h",
-     "line": 1447,
+     "line": 1455,
      "kind": "macro",
      "body": "\"SDL.window.create.emscripten.canvas_id\"",
      "guard": "",
@@ -91059,7 +91059,7 @@
     {
      "name": "SDL_PROP_WINDOW_CREATE_EMSCRIPTEN_KEYBOARD_ELEMENT_STRING",
      "header": "SDL_video.h",
-     "line": 1448,
+     "line": 1456,
      "kind": "macro",
      "body": "\"SDL.window.create.emscripten.keyboard_element\"",
      "guard": "",
@@ -91074,7 +91074,7 @@
     {
      "name": "SDL_GetWindowID",
      "header": "SDL_video.h",
-     "line": 1466,
+     "line": 1474,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91108,7 +91108,7 @@
     {
      "name": "SDL_GetWindowFromID",
      "header": "SDL_video.h",
-     "line": 1484,
+     "line": 1492,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -91142,7 +91142,7 @@
     {
      "name": "SDL_GetWindowParent",
      "header": "SDL_video.h",
-     "line": 1499,
+     "line": 1507,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -91180,7 +91180,7 @@
     {
      "name": "SDL_GetWindowProperties",
      "header": "SDL_video.h",
-     "line": 1628,
+     "line": 1636,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91214,7 +91214,7 @@
     {
      "name": "SDL_PROP_WINDOW_SHAPE_POINTER",
      "header": "SDL_video.h",
-     "line": 1630,
+     "line": 1638,
      "kind": "macro",
      "body": "\"SDL.window.shape\"",
      "guard": "",
@@ -91229,7 +91229,7 @@
     {
      "name": "SDL_PROP_WINDOW_HDR_ENABLED_BOOLEAN",
      "header": "SDL_video.h",
-     "line": 1631,
+     "line": 1639,
      "kind": "macro",
      "body": "\"SDL.window.HDR_enabled\"",
      "guard": "",
@@ -91244,7 +91244,7 @@
     {
      "name": "SDL_PROP_WINDOW_SDR_WHITE_LEVEL_FLOAT",
      "header": "SDL_video.h",
-     "line": 1632,
+     "line": 1640,
      "kind": "macro",
      "body": "\"SDL.window.SDR_white_level\"",
      "guard": "",
@@ -91259,7 +91259,7 @@
     {
      "name": "SDL_PROP_WINDOW_HDR_HEADROOM_FLOAT",
      "header": "SDL_video.h",
-     "line": 1633,
+     "line": 1641,
      "kind": "macro",
      "body": "\"SDL.window.HDR_headroom\"",
      "guard": "",
@@ -91274,7 +91274,7 @@
     {
      "name": "SDL_PROP_WINDOW_ANDROID_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1634,
+     "line": 1642,
      "kind": "macro",
      "body": "\"SDL.window.android.window\"",
      "guard": "",
@@ -91289,7 +91289,7 @@
     {
      "name": "SDL_PROP_WINDOW_ANDROID_SURFACE_POINTER",
      "header": "SDL_video.h",
-     "line": 1635,
+     "line": 1643,
      "kind": "macro",
      "body": "\"SDL.window.android.surface\"",
      "guard": "",
@@ -91304,7 +91304,7 @@
     {
      "name": "SDL_PROP_WINDOW_UIKIT_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1636,
+     "line": 1644,
      "kind": "macro",
      "body": "\"SDL.window.uikit.window\"",
      "guard": "",
@@ -91319,7 +91319,7 @@
     {
      "name": "SDL_PROP_WINDOW_UIKIT_METAL_VIEW_TAG_NUMBER",
      "header": "SDL_video.h",
-     "line": 1637,
+     "line": 1645,
      "kind": "macro",
      "body": "\"SDL.window.uikit.metal_view_tag\"",
      "guard": "",
@@ -91334,7 +91334,7 @@
     {
      "name": "SDL_PROP_WINDOW_UIKIT_OPENGL_FRAMEBUFFER_NUMBER",
      "header": "SDL_video.h",
-     "line": 1638,
+     "line": 1646,
      "kind": "macro",
      "body": "\"SDL.window.uikit.opengl.framebuffer\"",
      "guard": "",
@@ -91349,7 +91349,7 @@
     {
      "name": "SDL_PROP_WINDOW_UIKIT_OPENGL_RENDERBUFFER_NUMBER",
      "header": "SDL_video.h",
-     "line": 1639,
+     "line": 1647,
      "kind": "macro",
      "body": "\"SDL.window.uikit.opengl.renderbuffer\"",
      "guard": "",
@@ -91364,7 +91364,7 @@
     {
      "name": "SDL_PROP_WINDOW_UIKIT_OPENGL_RESOLVE_FRAMEBUFFER_NUMBER",
      "header": "SDL_video.h",
-     "line": 1640,
+     "line": 1648,
      "kind": "macro",
      "body": "\"SDL.window.uikit.opengl.resolve_framebuffer\"",
      "guard": "",
@@ -91379,7 +91379,7 @@
     {
      "name": "SDL_PROP_WINDOW_KMSDRM_DEVICE_INDEX_NUMBER",
      "header": "SDL_video.h",
-     "line": 1641,
+     "line": 1649,
      "kind": "macro",
      "body": "\"SDL.window.kmsdrm.dev_index\"",
      "guard": "",
@@ -91394,7 +91394,7 @@
     {
      "name": "SDL_PROP_WINDOW_KMSDRM_DRM_FD_NUMBER",
      "header": "SDL_video.h",
-     "line": 1642,
+     "line": 1650,
      "kind": "macro",
      "body": "\"SDL.window.kmsdrm.drm_fd\"",
      "guard": "",
@@ -91409,7 +91409,7 @@
     {
      "name": "SDL_PROP_WINDOW_KMSDRM_GBM_DEVICE_POINTER",
      "header": "SDL_video.h",
-     "line": 1643,
+     "line": 1651,
      "kind": "macro",
      "body": "\"SDL.window.kmsdrm.gbm_dev\"",
      "guard": "",
@@ -91424,7 +91424,7 @@
     {
      "name": "SDL_PROP_WINDOW_COCOA_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1644,
+     "line": 1652,
      "kind": "macro",
      "body": "\"SDL.window.cocoa.window\"",
      "guard": "",
@@ -91439,7 +91439,7 @@
     {
      "name": "SDL_PROP_WINDOW_COCOA_METAL_VIEW_TAG_NUMBER",
      "header": "SDL_video.h",
-     "line": 1645,
+     "line": 1653,
      "kind": "macro",
      "body": "\"SDL.window.cocoa.metal_view_tag\"",
      "guard": "",
@@ -91454,7 +91454,7 @@
     {
      "name": "SDL_PROP_WINDOW_OPENVR_OVERLAY_ID_NUMBER",
      "header": "SDL_video.h",
-     "line": 1646,
+     "line": 1654,
      "kind": "macro",
      "body": "\"SDL.window.openvr.overlay_id\"",
      "guard": "",
@@ -91469,7 +91469,7 @@
     {
      "name": "SDL_PROP_WINDOW_VIVANTE_DISPLAY_POINTER",
      "header": "SDL_video.h",
-     "line": 1647,
+     "line": 1655,
      "kind": "macro",
      "body": "\"SDL.window.vivante.display\"",
      "guard": "",
@@ -91484,7 +91484,7 @@
     {
      "name": "SDL_PROP_WINDOW_VIVANTE_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1648,
+     "line": 1656,
      "kind": "macro",
      "body": "\"SDL.window.vivante.window\"",
      "guard": "",
@@ -91499,7 +91499,7 @@
     {
      "name": "SDL_PROP_WINDOW_VIVANTE_SURFACE_POINTER",
      "header": "SDL_video.h",
-     "line": 1649,
+     "line": 1657,
      "kind": "macro",
      "body": "\"SDL.window.vivante.surface\"",
      "guard": "",
@@ -91514,7 +91514,7 @@
     {
      "name": "SDL_PROP_WINDOW_WIN32_HWND_POINTER",
      "header": "SDL_video.h",
-     "line": 1650,
+     "line": 1658,
      "kind": "macro",
      "body": "\"SDL.window.win32.hwnd\"",
      "guard": "",
@@ -91529,7 +91529,7 @@
     {
      "name": "SDL_PROP_WINDOW_WIN32_HDC_POINTER",
      "header": "SDL_video.h",
-     "line": 1651,
+     "line": 1659,
      "kind": "macro",
      "body": "\"SDL.window.win32.hdc\"",
      "guard": "",
@@ -91544,7 +91544,7 @@
     {
      "name": "SDL_PROP_WINDOW_WIN32_INSTANCE_POINTER",
      "header": "SDL_video.h",
-     "line": 1652,
+     "line": 1660,
      "kind": "macro",
      "body": "\"SDL.window.win32.instance\"",
      "guard": "",
@@ -91559,7 +91559,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_DISPLAY_POINTER",
      "header": "SDL_video.h",
-     "line": 1653,
+     "line": 1661,
      "kind": "macro",
      "body": "\"SDL.window.wayland.display\"",
      "guard": "",
@@ -91574,7 +91574,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_SURFACE_POINTER",
      "header": "SDL_video.h",
-     "line": 1654,
+     "line": 1662,
      "kind": "macro",
      "body": "\"SDL.window.wayland.surface\"",
      "guard": "",
@@ -91589,7 +91589,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_VIEWPORT_POINTER",
      "header": "SDL_video.h",
-     "line": 1655,
+     "line": 1663,
      "kind": "macro",
      "body": "\"SDL.window.wayland.viewport\"",
      "guard": "",
@@ -91604,7 +91604,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_EGL_WINDOW_POINTER",
      "header": "SDL_video.h",
-     "line": 1656,
+     "line": 1664,
      "kind": "macro",
      "body": "\"SDL.window.wayland.egl_window\"",
      "guard": "",
@@ -91619,7 +91619,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_XDG_SURFACE_POINTER",
      "header": "SDL_video.h",
-     "line": 1657,
+     "line": 1665,
      "kind": "macro",
      "body": "\"SDL.window.wayland.xdg_surface\"",
      "guard": "",
@@ -91634,7 +91634,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_XDG_TOPLEVEL_POINTER",
      "header": "SDL_video.h",
-     "line": 1658,
+     "line": 1666,
      "kind": "macro",
      "body": "\"SDL.window.wayland.xdg_toplevel\"",
      "guard": "",
@@ -91649,7 +91649,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_XDG_TOPLEVEL_EXPORT_HANDLE_STRING",
      "header": "SDL_video.h",
-     "line": 1659,
+     "line": 1667,
      "kind": "macro",
      "body": "\"SDL.window.wayland.xdg_toplevel_export_handle\"",
      "guard": "",
@@ -91664,7 +91664,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_XDG_POPUP_POINTER",
      "header": "SDL_video.h",
-     "line": 1660,
+     "line": 1668,
      "kind": "macro",
      "body": "\"SDL.window.wayland.xdg_popup\"",
      "guard": "",
@@ -91679,7 +91679,7 @@
     {
      "name": "SDL_PROP_WINDOW_WAYLAND_XDG_POSITIONER_POINTER",
      "header": "SDL_video.h",
-     "line": 1661,
+     "line": 1669,
      "kind": "macro",
      "body": "\"SDL.window.wayland.xdg_positioner\"",
      "guard": "",
@@ -91694,7 +91694,7 @@
     {
      "name": "SDL_PROP_WINDOW_X11_DISPLAY_POINTER",
      "header": "SDL_video.h",
-     "line": 1662,
+     "line": 1670,
      "kind": "macro",
      "body": "\"SDL.window.x11.display\"",
      "guard": "",
@@ -91709,7 +91709,7 @@
     {
      "name": "SDL_PROP_WINDOW_X11_SCREEN_NUMBER",
      "header": "SDL_video.h",
-     "line": 1663,
+     "line": 1671,
      "kind": "macro",
      "body": "\"SDL.window.x11.screen\"",
      "guard": "",
@@ -91724,7 +91724,7 @@
     {
      "name": "SDL_PROP_WINDOW_X11_WINDOW_NUMBER",
      "header": "SDL_video.h",
-     "line": 1664,
+     "line": 1672,
      "kind": "macro",
      "body": "\"SDL.window.x11.window\"",
      "guard": "",
@@ -91739,7 +91739,7 @@
     {
      "name": "SDL_PROP_WINDOW_EMSCRIPTEN_CANVAS_ID_STRING",
      "header": "SDL_video.h",
-     "line": 1665,
+     "line": 1673,
      "kind": "macro",
      "body": "\"SDL.window.emscripten.canvas_id\"",
      "guard": "",
@@ -91754,7 +91754,7 @@
     {
      "name": "SDL_PROP_WINDOW_EMSCRIPTEN_KEYBOARD_ELEMENT_STRING",
      "header": "SDL_video.h",
-     "line": 1666,
+     "line": 1674,
      "kind": "macro",
      "body": "\"SDL.window.emscripten.keyboard_element\"",
      "guard": "",
@@ -91769,7 +91769,7 @@
     {
      "name": "SDL_GetWindowFlags",
      "header": "SDL_video.h",
-     "line": 1687,
+     "line": 1695,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91803,7 +91803,7 @@
     {
      "name": "SDL_SetWindowTitle",
      "header": "SDL_video.h",
-     "line": 1705,
+     "line": 1713,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91849,7 +91849,7 @@
     {
      "name": "SDL_GetWindowTitle",
      "header": "SDL_video.h",
-     "line": 1720,
+     "line": 1728,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -91887,7 +91887,7 @@
     {
      "name": "SDL_SetWindowIcon",
      "header": "SDL_video.h",
-     "line": 1747,
+     "line": 1755,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91933,7 +91933,7 @@
     {
      "name": "SDL_SetWindowPosition",
      "header": "SDL_video.h",
-     "line": 1788,
+     "line": 1796,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -91983,7 +91983,7 @@
     {
      "name": "SDL_GetWindowPosition",
      "header": "SDL_video.h",
-     "line": 1813,
+     "line": 1821,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92041,7 +92041,7 @@
     {
      "name": "SDL_SetWindowSize",
      "header": "SDL_video.h",
-     "line": 1850,
+     "line": 1858,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92091,7 +92091,7 @@
     {
      "name": "SDL_GetWindowSize",
      "header": "SDL_video.h",
-     "line": 1874,
+     "line": 1882,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92149,7 +92149,7 @@
     {
      "name": "SDL_GetWindowSafeArea",
      "header": "SDL_video.h",
-     "line": 1896,
+     "line": 1904,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92195,7 +92195,7 @@
     {
      "name": "SDL_SetWindowAspectRatio",
      "header": "SDL_video.h",
-     "line": 1937,
+     "line": 1945,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92245,7 +92245,7 @@
     {
      "name": "SDL_GetWindowAspectRatio",
      "header": "SDL_video.h",
-     "line": 1956,
+     "line": 1964,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92303,7 +92303,7 @@
     {
      "name": "SDL_GetWindowBordersSize",
      "header": "SDL_video.h",
-     "line": 1993,
+     "line": 2001,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92385,7 +92385,7 @@
     {
      "name": "SDL_GetWindowSizeInPixels",
      "header": "SDL_video.h",
-     "line": 2013,
+     "line": 2021,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92443,7 +92443,7 @@
     {
      "name": "SDL_SetWindowMinimumSize",
      "header": "SDL_video.h",
-     "line": 2031,
+     "line": 2039,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92493,7 +92493,7 @@
     {
      "name": "SDL_GetWindowMinimumSize",
      "header": "SDL_video.h",
-     "line": 2051,
+     "line": 2059,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92551,7 +92551,7 @@
     {
      "name": "SDL_SetWindowMaximumSize",
      "header": "SDL_video.h",
-     "line": 2069,
+     "line": 2077,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92601,7 +92601,7 @@
     {
      "name": "SDL_GetWindowMaximumSize",
      "header": "SDL_video.h",
-     "line": 2089,
+     "line": 2097,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92659,7 +92659,7 @@
     {
      "name": "SDL_SetWindowBordered",
      "header": "SDL_video.h",
-     "line": 2111,
+     "line": 2119,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92701,7 +92701,7 @@
     {
      "name": "SDL_SetWindowResizable",
      "header": "SDL_video.h",
-     "line": 2133,
+     "line": 2141,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92743,7 +92743,7 @@
     {
      "name": "SDL_SetWindowAlwaysOnTop",
      "header": "SDL_video.h",
-     "line": 2152,
+     "line": 2160,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92785,7 +92785,7 @@
     {
      "name": "SDL_SetWindowFillDocument",
      "header": "SDL_video.h",
-     "line": 2183,
+     "line": 2191,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92827,7 +92827,7 @@
     {
      "name": "SDL_ShowWindow",
      "header": "SDL_video.h",
-     "line": 2199,
+     "line": 2207,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92861,7 +92861,7 @@
     {
      "name": "SDL_HideWindow",
      "header": "SDL_video.h",
-     "line": 2215,
+     "line": 2223,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92895,7 +92895,7 @@
     {
      "name": "SDL_RaiseWindow",
      "header": "SDL_video.h",
-     "line": 2235,
+     "line": 2243,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92929,7 +92929,7 @@
     {
      "name": "SDL_MaximizeWindow",
      "header": "SDL_video.h",
-     "line": 2269,
+     "line": 2277,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92963,7 +92963,7 @@
     {
      "name": "SDL_MinimizeWindow",
      "header": "SDL_video.h",
-     "line": 2298,
+     "line": 2306,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -92997,7 +92997,7 @@
     {
      "name": "SDL_RestoreWindow",
      "header": "SDL_video.h",
-     "line": 2328,
+     "line": 2336,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93031,7 +93031,7 @@
     {
      "name": "SDL_SetWindowFullscreen",
      "header": "SDL_video.h",
-     "line": 2360,
+     "line": 2368,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93073,7 +93073,7 @@
     {
      "name": "SDL_SyncWindow",
      "header": "SDL_video.h",
-     "line": 2391,
+     "line": 2399,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93107,7 +93107,7 @@
     {
      "name": "SDL_WindowHasSurface",
      "header": "SDL_video.h",
-     "line": 2406,
+     "line": 2414,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93141,7 +93141,7 @@
     {
      "name": "SDL_GetWindowSurface",
      "header": "SDL_video.h",
-     "line": 2435,
+     "line": 2443,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -93179,7 +93179,7 @@
     {
      "name": "SDL_SetWindowSurfaceVSync",
      "header": "SDL_video.h",
-     "line": 2461,
+     "line": 2469,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93221,7 +93221,7 @@
     {
      "name": "SDL_WINDOW_SURFACE_VSYNC_DISABLED",
      "header": "SDL_video.h",
-     "line": 2463,
+     "line": 2471,
      "kind": "macro",
      "body": "0",
      "guard": "",
@@ -93236,7 +93236,7 @@
     {
      "name": "SDL_WINDOW_SURFACE_VSYNC_ADAPTIVE",
      "header": "SDL_video.h",
-     "line": 2464,
+     "line": 2472,
      "kind": "macro",
      "body": "(-1)",
      "guard": "",
@@ -93251,7 +93251,7 @@
     {
      "name": "SDL_GetWindowSurfaceVSync",
      "header": "SDL_video.h",
-     "line": 2481,
+     "line": 2489,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93297,7 +93297,7 @@
     {
      "name": "SDL_UpdateWindowSurface",
      "header": "SDL_video.h",
-     "line": 2502,
+     "line": 2510,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93331,7 +93331,7 @@
     {
      "name": "SDL_UpdateWindowSurfaceRects",
      "header": "SDL_video.h",
-     "line": 2531,
+     "line": 2539,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93385,7 +93385,7 @@
     {
      "name": "SDL_DestroyWindowSurface",
      "header": "SDL_video.h",
-     "line": 2547,
+     "line": 2555,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93419,7 +93419,7 @@
     {
      "name": "SDL_SetWindowKeyboardGrab",
      "header": "SDL_video.h",
-     "line": 2580,
+     "line": 2588,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93461,7 +93461,7 @@
     {
      "name": "SDL_SetWindowMouseGrab",
      "header": "SDL_video.h",
-     "line": 2600,
+     "line": 2608,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93503,7 +93503,7 @@
     {
      "name": "SDL_GetWindowKeyboardGrab",
      "header": "SDL_video.h",
-     "line": 2614,
+     "line": 2622,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93537,7 +93537,7 @@
     {
      "name": "SDL_GetWindowMouseGrab",
      "header": "SDL_video.h",
-     "line": 2631,
+     "line": 2639,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93571,7 +93571,7 @@
     {
      "name": "SDL_GetGrabbedWindow",
      "header": "SDL_video.h",
-     "line": 2645,
+     "line": 2653,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -93596,7 +93596,7 @@
     {
      "name": "SDL_SetWindowMouseRect",
      "header": "SDL_video.h",
-     "line": 2667,
+     "line": 2675,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93642,7 +93642,7 @@
     {
      "name": "SDL_GetWindowMouseRect",
      "header": "SDL_video.h",
-     "line": 2684,
+     "line": 2692,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -93680,7 +93680,7 @@
     {
      "name": "SDL_SetWindowOpacity",
      "header": "SDL_video.h",
-     "line": 2705,
+     "line": 2713,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93722,7 +93722,7 @@
     {
      "name": "SDL_GetWindowOpacity",
      "header": "SDL_video.h",
-     "line": 2723,
+     "line": 2731,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93756,7 +93756,7 @@
     {
      "name": "SDL_SetWindowParent",
      "header": "SDL_video.h",
-     "line": 2757,
+     "line": 2765,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93802,7 +93802,7 @@
     {
      "name": "SDL_SetWindowModal",
      "header": "SDL_video.h",
-     "line": 2777,
+     "line": 2785,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93844,7 +93844,7 @@
     {
      "name": "SDL_SetWindowFocusable",
      "header": "SDL_video.h",
-     "line": 2791,
+     "line": 2799,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93886,7 +93886,7 @@
     {
      "name": "SDL_ShowWindowSystemMenu",
      "header": "SDL_video.h",
-     "line": 2817,
+     "line": 2825,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -93936,58 +93936,58 @@
     {
      "name": "SDL_HitTestResult",
      "header": "SDL_video.h",
-     "line": 2828,
+     "line": 2836,
      "kind": "enum",
      "constants": [
       {
        "name": "SDL_HITTEST_NORMAL",
        "value": 0,
-       "line": 2830
+       "line": 2838
       },
       {
        "name": "SDL_HITTEST_DRAGGABLE",
        "value": 1,
-       "line": 2831
+       "line": 2839
       },
       {
        "name": "SDL_HITTEST_RESIZE_TOPLEFT",
        "value": 2,
-       "line": 2832
+       "line": 2840
       },
       {
        "name": "SDL_HITTEST_RESIZE_TOP",
        "value": 3,
-       "line": 2833
+       "line": 2841
       },
       {
        "name": "SDL_HITTEST_RESIZE_TOPRIGHT",
        "value": 4,
-       "line": 2834
+       "line": 2842
       },
       {
        "name": "SDL_HITTEST_RESIZE_RIGHT",
        "value": 5,
-       "line": 2835
+       "line": 2843
       },
       {
        "name": "SDL_HITTEST_RESIZE_BOTTOMRIGHT",
        "value": 6,
-       "line": 2836
+       "line": 2844
       },
       {
        "name": "SDL_HITTEST_RESIZE_BOTTOM",
        "value": 7,
-       "line": 2837
+       "line": 2845
       },
       {
        "name": "SDL_HITTEST_RESIZE_BOTTOMLEFT",
        "value": 8,
-       "line": 2838
+       "line": 2846
       },
       {
        "name": "SDL_HITTEST_RESIZE_LEFT",
        "value": 9,
-       "line": 2839
+       "line": 2847
       }
      ],
      "platforms": [
@@ -94000,7 +94000,7 @@
     {
      "name": "SDL_HitTestResult",
      "header": "SDL_video.h",
-     "line": 2840,
+     "line": 2848,
      "kind": "typedef",
      "type": {
       "t": "enum",
@@ -94017,7 +94017,7 @@
     {
      "name": "SDL_HitTest",
      "header": "SDL_video.h",
-     "line": 2852,
+     "line": 2860,
      "kind": "typedef",
      "type": {
       "t": "ptr",
@@ -94076,7 +94076,7 @@
     {
      "name": "SDL_SetWindowHitTest",
      "header": "SDL_video.h",
-     "line": 2898,
+     "line": 2906,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94130,7 +94130,7 @@
     {
      "name": "SDL_SetWindowShape",
      "header": "SDL_video.h",
-     "line": 2926,
+     "line": 2934,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94176,7 +94176,7 @@
     {
      "name": "SDL_FlashWindow",
      "header": "SDL_video.h",
-     "line": 2940,
+     "line": 2948,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94218,7 +94218,7 @@
     {
      "name": "SDL_SetWindowProgressState",
      "header": "SDL_video.h",
-     "line": 2955,
+     "line": 2963,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94260,7 +94260,7 @@
     {
      "name": "SDL_GetWindowProgressState",
      "header": "SDL_video.h",
-     "line": 2968,
+     "line": 2976,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94294,7 +94294,7 @@
     {
      "name": "SDL_SetWindowProgressValue",
      "header": "SDL_video.h",
-     "line": 2983,
+     "line": 2991,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94336,7 +94336,7 @@
     {
      "name": "SDL_GetWindowProgressValue",
      "header": "SDL_video.h",
-     "line": 2996,
+     "line": 3004,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94370,7 +94370,7 @@
     {
      "name": "SDL_DestroyWindow",
      "header": "SDL_video.h",
-     "line": 3018,
+     "line": 3026,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94404,7 +94404,7 @@
     {
      "name": "SDL_ScreenSaverEnabled",
      "header": "SDL_video.h",
-     "line": 3037,
+     "line": 3045,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94425,7 +94425,7 @@
     {
      "name": "SDL_EnableScreenSaver",
      "header": "SDL_video.h",
-     "line": 3052,
+     "line": 3060,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94446,7 +94446,7 @@
     {
      "name": "SDL_DisableScreenSaver",
      "header": "SDL_video.h",
-     "line": 3073,
+     "line": 3081,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94467,7 +94467,7 @@
     {
      "name": "SDL_GL_LoadLibrary",
      "header": "SDL_video.h",
-     "line": 3103,
+     "line": 3111,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94501,7 +94501,7 @@
     {
      "name": "SDL_GL_GetProcAddress",
      "header": "SDL_video.h",
-     "line": 3158,
+     "line": 3167,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94535,7 +94535,7 @@
     {
      "name": "SDL_EGL_GetProcAddress",
      "header": "SDL_video.h",
-     "line": 3177,
+     "line": 3187,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94569,7 +94569,7 @@
     {
      "name": "SDL_GL_UnloadLibrary",
      "header": "SDL_video.h",
-     "line": 3188,
+     "line": 3198,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94590,7 +94590,7 @@
     {
      "name": "SDL_GL_ExtensionSupported",
      "header": "SDL_video.h",
-     "line": 3211,
+     "line": 3222,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94624,7 +94624,7 @@
     {
      "name": "SDL_GL_ResetAttributes",
      "header": "SDL_video.h",
-     "line": 3223,
+     "line": 3238,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94645,7 +94645,7 @@
     {
      "name": "SDL_GL_SetAttribute",
      "header": "SDL_video.h",
-     "line": 3246,
+     "line": 3265,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94683,7 +94683,7 @@
     {
      "name": "SDL_GL_GetAttribute",
      "header": "SDL_video.h",
-     "line": 3264,
+     "line": 3286,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94725,7 +94725,7 @@
     {
      "name": "SDL_GL_CreateContext",
      "header": "SDL_video.h",
-     "line": 3294,
+     "line": 3316,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94759,7 +94759,7 @@
     {
      "name": "SDL_GL_MakeCurrent",
      "header": "SDL_video.h",
-     "line": 3312,
+     "line": 3342,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94801,7 +94801,7 @@
     {
      "name": "SDL_GL_GetCurrentWindow",
      "header": "SDL_video.h",
-     "line": 3324,
+     "line": 3354,
      "kind": "function",
      "ret": {
       "t": "ptr",
@@ -94826,7 +94826,7 @@
     {
      "name": "SDL_GL_GetCurrentContext",
      "header": "SDL_video.h",
-     "line": 3338,
+     "line": 3368,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94847,7 +94847,7 @@
     {
      "name": "SDL_EGL_GetCurrentDisplay",
      "header": "SDL_video.h",
-     "line": 3350,
+     "line": 3380,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94868,7 +94868,7 @@
     {
      "name": "SDL_EGL_GetCurrentConfig",
      "header": "SDL_video.h",
-     "line": 3362,
+     "line": 3392,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94889,7 +94889,7 @@
     {
      "name": "SDL_EGL_GetWindowSurface",
      "header": "SDL_video.h",
-     "line": 3375,
+     "line": 3407,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94923,7 +94923,7 @@
     {
      "name": "SDL_EGL_SetAttributeCallbacks",
      "header": "SDL_video.h",
-     "line": 3397,
+     "line": 3433,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -94981,7 +94981,7 @@
     {
      "name": "SDL_GL_SetSwapInterval",
      "header": "SDL_video.h",
-     "line": 3430,
+     "line": 3467,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -95011,7 +95011,7 @@
     {
      "name": "SDL_GL_GetSwapInterval",
      "header": "SDL_video.h",
-     "line": 3451,
+     "line": 3489,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -95045,7 +95045,7 @@
     {
      "name": "SDL_GL_SwapWindow",
      "header": "SDL_video.h",
-     "line": 3471,
+     "line": 3509,
      "kind": "function",
      "ret": {
       "t": "name",
@@ -95079,7 +95079,7 @@
     {
      "name": "SDL_GL_DestroyContext",
      "header": "SDL_video.h",
-     "line": 3486,
+     "line": 3524,
      "kind": "function",
      "ret": {
       "t": "name",
