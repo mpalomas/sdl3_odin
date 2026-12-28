@@ -2,7 +2,7 @@
 
 [SDL 3](https://libsdl.org) for Odin: bindings generated from SDL's headers, and SDL built for size, as static and shared libraries for Linux (x86-64), macOS (arm64) and Windows (x86-64).
 
-Current version: SDL 3.4.20.
+Current version: SDL 3.4.22.
 
 ## What is built
 
